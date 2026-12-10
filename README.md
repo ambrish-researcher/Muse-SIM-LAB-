@@ -4,6 +4,8 @@
 
 An original, independent spatial learning experience. The user's final **Construct, Activate, Experiment** request supersedes conflicting playback and portal-preview requirements in `MASTER_PROMPT.txt`.
 
+**Demo video:** [Watch MUSE SIM LAB on YouTube](https://youtu.be/7YwmXRgnT_s)
+
 ## Run
 
 Node 24 and npm are required. On Windows PowerShell use `npm.cmd` when execution policy blocks `npm.ps1`.
